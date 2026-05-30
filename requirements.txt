@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+flask
+numpy
+RPi.GPIO
+adafruit-circuitpython-dht
+smbus2
